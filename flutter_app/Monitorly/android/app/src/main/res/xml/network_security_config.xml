@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Default: do not permit cleartext -->
+    <base-config cleartextTrafficPermitted="false" />
+
+    <!-- Allow cleartext for a specific domain only (useful if you're testing HTTP) -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">zee1604-monitorly.hf.space</domain>
+    </domain-config>
+
+    <!-- Optional: trust system CAs (default) -->
+    <debug-overrides>
+        <!-- debug overrides can be added here if needed during local debug -->
+    </debug-overrides>
+</network-security-config>
