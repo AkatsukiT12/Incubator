@@ -1,6 +1,8 @@
-# 🏥 Smart Incubator Monitoring System
-
 <div align="center">
+
+<img src="path/to/akatsuki-logo.png" alt="Akatsuki Medical Logo" width="120" height="120"/>
+
+# 暁 Smart Incubator Monitoring System
 
 ### Real-time vital signs monitoring for neonatal care
 
@@ -230,4 +232,9 @@ flutter run
 - **Remote Monitoring** - Medical staff alerted immediately
 - **Continuous Monitoring** - 24/7 real-time data collection
 - **Multi-modal Alerts** - Visual + audio notifications
+---
+<div align="center">
+    
+*暁 Dawn of safer neonatal care*
 
+</div>
