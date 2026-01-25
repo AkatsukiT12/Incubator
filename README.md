@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="path/to/akatsuki-logo.png" alt="Akatsuki Medical Logo" width="120" height="120"/>
+<img src="akatsuki_logo.png" alt="Akatsuki Medical Logo" width="120" height="120"/>
 
 # 暁 Smart Incubator Monitoring System
 
